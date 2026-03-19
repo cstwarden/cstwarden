@@ -1,8 +1,7 @@
 # codestreetdreamer
 
 🔐 Cybersecurity student | Warsaw, Poland
-🎯 Goal: IT Security role by Oct 2025
-📚 TryHackMe: Top 15% · 52 rooms
+🎯 Goal: IT Security role by Oct 2026
 
 ## Currently learning
 - Linux fundamentals
