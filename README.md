@@ -7,6 +7,7 @@
 - Linux fundamentals
 - Networking
 - OverTheWire Bandit
+- Python
 
 ## Platforms
 - TryHackMe: https://tryhackme.com/p/codestreet.dream
