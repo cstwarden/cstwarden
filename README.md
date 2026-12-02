@@ -1,7 +1,7 @@
 # codestreetdreamer
 
 🔐 Cybersecurity student | Warsaw, Poland
-🎯 Goal: IT Security role by Oct 2026
+🎯 Goal: IT Security role by march 2027
 
 ## Currently learning
 - Linux fundamentals
